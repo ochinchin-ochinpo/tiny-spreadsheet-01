@@ -1,2 +1,2 @@
-f=require('fs'),z=require('zlib');
-eval(String(z.brotliDecompressSync(f.readFileSync(__dirname+'/a'))));
+import f from'fs';import{brotliDecompressSync as D}from'zlib';
+eval(D(f.readFileSync(new URL('a',import.meta.url)))+'')
